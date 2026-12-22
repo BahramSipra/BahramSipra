@@ -15,6 +15,21 @@
 
 <br>
 
+### 📂 Selected work
+
+Case-study write-ups of projects I've built for clients — production source is kept private, but each repo breaks down the architecture and the hard parts.
+
+| Project | What it does |
+|---|---|
+| 📍 [Google Maps Lead Generation SaaS](https://github.com/BahramSipra/google-maps-leads-saas) | Credit-metered API + dashboard that turns a Maps search into an enriched, exportable lead list |
+| 🔄 [Supplier → Odoo Product Sync](https://github.com/BahramSipra/shopify-odoo-product-sync) | Scheduled pipeline syncing 4 supplier catalogs into a client's Odoo store |
+| 🏢 [CRE Broker Directory Extraction](https://github.com/BahramSipra/cre-broker-lead-extractor) | Aggregates broker contact data from 10+ commercial real estate firms |
+| 🏠 [Real-Estate Data via Zyte API](https://github.com/BahramSipra/real-estate-data-zyte-api) | Scrapy + Zyte API integration for a defended, JS-rendered valuation site |
+| 🔐 [JWT API Reverse-Engineering](https://github.com/BahramSipra/jwt-api-reverse-engineering) | Bulk extraction from an undocumented internal API, auth'd via a captured bearer token |
+| 🕵️ [Automated Browser Session Manager](https://github.com/BahramSipra/automated-browser-session-manager) | Persistent login/session handling for a gated portal, avoiding repeated-login bot detection |
+
+<br>
+
 ### 🧰 Tools & Technologies
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
